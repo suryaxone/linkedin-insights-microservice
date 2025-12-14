@@ -1,0 +1,126 @@
+{
+	"info": {
+		"_postman_id": "897ce27a-4ae0-489c-bbf4-2ea44e9db6a7",
+		"name": "LinkedIn Insights Microservice",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50797137",
+		"_collection_link": "https://surya227134-8609138.postman.co/workspace/Surya's-Workspace~5de5aca5-f1cf-45ef-8f9d-541699a5ad3f/collection/50797137-897ce27a-4ae0-489c-bbf4-2ea44e9db6a7?action=share&source=collection_link&creator=50797137"
+	},
+	"item": [
+		{
+			"name": "Get Page Details",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/pages/deepsolv\n",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"pages",
+						"deepsolv\n"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Page Posts",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/pages/deepsolv/posts\n",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"pages",
+						"deepsolv",
+						"posts\n"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Page Employees",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/pages/deepsolv/employees\n",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"pages",
+						"deepsolv",
+						"employees\n"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Page Followers",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Post Comments",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Search Pages",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://127.0.0.1:8000",
+			"type": "string"
+		}
+	]
+}
